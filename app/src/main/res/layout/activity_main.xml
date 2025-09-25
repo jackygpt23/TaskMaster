@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TaskMaster"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Tu gestor de tareas"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/btnWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:onClick="openWelcome"
+            android:text="Pantalla de bienvenida"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/btnWidgets"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Widgets (CheckBox, Radio, Rating, Progress, ImageView, Spinner)"
+            android:onClick="openWidgets"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/btnConstraint"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ejemplo ConstraintLayout"
+            android:onClick="openConstraint"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/btnTable"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ejemplo TableLayout"
+            android:onClick="openTable"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/btnTasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:onClick="openTasks"
+            android:text="Ver/Agregar Tareas"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+</ScrollView>

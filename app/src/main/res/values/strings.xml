@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TaskMaster</string>
+    <string name="title">Lista de tareas ✏️</string>
+    <string name="label_description">Descripción</string>
+    <string name="label_time">Hora</string>
+    <string name="btn_add">Agregar</string>
+    <string name="btn_cancel">Cancelar</string>
+</resources>
